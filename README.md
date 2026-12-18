@@ -166,3 +166,15 @@ python3 finalize_patch.py
 # 4. Generate the exact 2-layer KiCad PCB layout
 python3 gen_kicad_pcb.py
 ```
+---
+
+## 10. Author
+
+**Hemanth Narasimhareddy**  
+B.E. Electronics & Communication Engineering — Mangalore Institute of Technology & Engineering (MITE)  
+Focus Areas: RF & Antenna Design | VLSI / ASIC Physical Design | Embedded Systems
+
+[![GitHub](https://img.shields.io/badge/GitHub-Hemanth--n--reddy-181717?logo=github)](https://github.com/Hemanth-n-reddy)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](hemanthreddy.n1984@gmail.com)
+
+*Open to Aerospace & Defence RF Engineering, VLSI, and Semiconductor Hardware internships and graduate roles.*
