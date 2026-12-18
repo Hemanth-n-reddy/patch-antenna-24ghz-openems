@@ -5,3 +5,4 @@ __pycache__/
 *.lck
 *.kicad_prl
 _autosave-*
+fp-info-cache
