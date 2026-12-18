@@ -1,0 +1,6 @@
+.venv/
+sim_data/
+__pycache__/
+*.pyc
+*.lck
+*.kicad_prl
