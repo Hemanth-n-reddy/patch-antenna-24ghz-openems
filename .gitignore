@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 *.lck
 *.kicad_prl
+_autosave-*
